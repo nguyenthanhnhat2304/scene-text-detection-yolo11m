@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="500" viewBox="0 0 1500 500">
+<defs>
+<style>
+.t{font:700 28px Arial,sans-serif;fill:#17243a}.s{font:400 15px Arial,sans-serif;fill:#56657a}
+.h{font:700 17px Arial,sans-serif;fill:#17243a}.b{font:400 14px Arial,sans-serif;fill:#56657a}
+.a{stroke:#66758a;stroke-width:3;fill:none;marker-end:url(#m)}
+</style>
+<marker id="m" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#66758a"/></marker>
+<filter id="d"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1e293b" flood-opacity=".12"/></filter>
+</defs>
+<rect width="1500" height="500" fill="white"/>
+<text x="750" y="50" text-anchor="middle" class="t">Scene Text Detection Pipeline using YOLO11m</text>
+<text x="750" y="79" text-anchor="middle" class="s">Localizing text regions in natural images from ICDAR 2003 annotations</text>
+<path d="M220 245H267M475 245H522M730 245H777M985 245H1032M1240 245H1287" class="a"/>
+<g filter="url(#d)">
+<rect x="20" y="165" width="200" height="160" rx="18" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+<rect x="275" y="165" width="200" height="160" rx="18" fill="#fff7ed" stroke="#f97316" stroke-width="2"/>
+<rect x="530" y="165" width="200" height="160" rx="18" fill="#f0fdf4" stroke="#22c55e" stroke-width="2"/>
+<rect x="785" y="165" width="200" height="160" rx="18" fill="#faf5ff" stroke="#8b5cf6" stroke-width="2"/>
+<rect x="1040" y="165" width="200" height="160" rx="18" fill="#fef2f2" stroke="#ef4444" stroke-width="2"/>
+<rect x="1295" y="165" width="185" height="160" rx="18" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+</g>
+<text x="120" y="207" text-anchor="middle" class="h">ICDAR 2003</text><text x="120" y="239" text-anchor="middle" class="b">Images + XML</text><text x="120" y="262" text-anchor="middle" class="b">annotations</text><text x="120" y="291" text-anchor="middle" class="b">Text boxes</text>
+<text x="375" y="207" text-anchor="middle" class="h">Parse XML</text><text x="375" y="239" text-anchor="middle" class="b">Read image paths</text><text x="375" y="262" text-anchor="middle" class="b">and boxes</text><text x="375" y="291" text-anchor="middle" class="b">Filter labels</text>
+<text x="630" y="207" text-anchor="middle" class="h">YOLO Format</text><text x="630" y="239" text-anchor="middle" class="b">Normalize boxes</text><text x="630" y="262" text-anchor="middle" class="b">class = text</text><text x="630" y="291" text-anchor="middle" class="b">Create splits</text>
+<text x="885" y="207" text-anchor="middle" class="h">Fine-tune</text><text x="885" y="239" text-anchor="middle" class="b">YOLO11m</text><text x="885" y="262" text-anchor="middle" class="b">pretrained model</text><text x="885" y="291" text-anchor="middle" class="b">Transfer learning</text>
+<text x="1140" y="207" text-anchor="middle" class="h">Evaluate</text><text x="1140" y="239" text-anchor="middle" class="b">Precision / Recall</text><text x="1140" y="262" text-anchor="middle" class="b">mAP@50</text><text x="1140" y="291" text-anchor="middle" class="b">mAP@50:95</text>
+<text x="1387" y="207" text-anchor="middle" class="h">Inference</text><text x="1387" y="239" text-anchor="middle" class="b">Predict text</text><text x="1387" y="262" text-anchor="middle" class="b">regions and draw</text><text x="1387" y="285" text-anchor="middle" class="b">bounding boxes</text>
+<rect x="486" y="382" width="528" height="63" rx="14" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="750" y="410" text-anchor="middle" class="h">Output: localized text regions in natural images</text>
+<text x="750" y="433" text-anchor="middle" class="b">One-class object detection — not text transcription / OCR</text>
+</svg>
